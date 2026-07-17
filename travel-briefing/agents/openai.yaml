@@ -1,0 +1,4 @@
+interface:
+  display_name: "旅行资料简报"
+  short_description: "将分散旅行资料核对为可执行可保存的行程简报和分类档案"
+  default_prompt: "Use $travel-briefing to audit my travel documents and create a verified trip brief."
